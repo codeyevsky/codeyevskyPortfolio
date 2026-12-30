@@ -315,7 +315,7 @@ export default async function Home() {
       </section>
 
       {/* footer */}
-      <footer className="flex items-center justify-center gap-6 py-8 text-neutral-400">
+      <footer className="flex flex-wrap items-center justify-center gap-6 py-8 text-neutral-400">
         <a href="https://github.com/codeyevsky" aria-label="GitHub" className="transition-opacity hover:opacity-70">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden>
             <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.78 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.77 1.04.77 2.1 0 1.52-.01 2.74-.01 3.11 0 .31.2.68.8.56A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z" />
@@ -337,6 +337,22 @@ export default async function Home() {
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden>
             <rect x="2.5" y="5" width="19" height="14" rx="2.5" />
             <path d="m3.5 6.5 8.5 7 8.5-7" />
+          </svg>
+        </a>
+        <a href="https://scholar.google.com/citations?user=10djG28AAAAJ&hl=en" aria-label="Google Scholar" target="_blank" rel="noreferrer" className="transition-opacity hover:opacity-70">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden>
+            <path d="M12 3.5 1.8 9 12 14.5 22.2 9 12 3.5z" />
+            <path d="M5.5 11.2v4.3c0 1.9 2.9 3.4 6.5 3.4s6.5-1.5 6.5-3.4v-4.3" />
+          </svg>
+        </a>
+        <a href="https://www.lesswrong.com/users/cinar-sycamore-yildirim" aria-label="LessWrong" target="_blank" rel="noreferrer" className="transition-opacity hover:opacity-70">
+          <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden>
+            <text x="12" y="17" textAnchor="middle" fontSize="12" fontFamily="serif" fontWeight="600" fill="currentColor">LW</text>
+          </svg>
+        </a>
+        <a href="https://www.alignmentforum.org/users/cinar-sycamore-yildirim" aria-label="Alignment Forum" target="_blank" rel="noreferrer" className="transition-opacity hover:opacity-70">
+          <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden>
+            <text x="12" y="17" textAnchor="middle" fontSize="12" fontFamily="serif" fontWeight="600" fill="currentColor">AF</text>
           </svg>
         </a>
       </footer>
