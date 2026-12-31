@@ -355,6 +355,12 @@ export default async function Home() {
             <text x="12" y="17" textAnchor="middle" fontSize="12" fontFamily="serif" fontWeight="600" fill="currentColor">AF</text>
           </svg>
         </a>
+        <a href="https://orcid.org/0009-0008-1356-1479" aria-label="ORCID" target="_blank" rel="noreferrer" className="transition-opacity hover:opacity-70">
+          <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden>
+            <circle cx="12" cy="12" r="10.1" fill="none" stroke="currentColor" strokeWidth="1.8" />
+            <text x="12" y="16" textAnchor="middle" fontSize="11" fontFamily="sans-serif" fontWeight="700" fill="currentColor">iD</text>
+          </svg>
+        </a>
       </footer>
     </main>
   );
