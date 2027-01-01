@@ -28,6 +28,30 @@ const ventures = [
   },
 ];
 
+const papers = [
+  {
+    title: "False Positives Cluster",
+    subtitle:
+      "Why Guards for AI Agents Should Be Judged by the Sessions They Interrupt",
+    authors: "Çınar Yıldırım, Emirhan Demir",
+    venue: "Preprint · Dec 2026",
+    summary:
+      "Guards for AI coding agents are judged by how many harmless calls they block. We replayed them on 15,357 public sessions and measured how often they interrupt the work instead.",
+    href: "https://solongate.org/research/false-positives-cluster/",
+    links: [
+      {
+        label: "PDF",
+        href: "https://solongate.org/blog-assets/false-positives-cluster.pdf",
+      },
+      {
+        label: "Data and code",
+        href: "https://github.com/solongate/false-positives-cluster",
+      },
+      { label: "DOI", href: "https://doi.org/10.5281/zenodo.25864241" },
+    ],
+  },
+];
+
 const repos = [
   "solongate/agent-security",
   "solongate/psirtmap",
@@ -221,6 +245,44 @@ export default async function Home() {
               <span className="text-sm text-neutral-400">
                 {v.role} · {v.period}
               </span>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+
+      {/* research */}
+      <section className="mx-auto w-full max-w-5xl px-8 py-8 md:py-20">
+        <h2 className="mb-10 inline-block bg-neutral-100 px-3 py-1 text-2xl font-semibold text-neutral-900">
+          Research
+        </h2>
+        <ul className="divide-y divide-neutral-500/30">
+          {papers.map((p) => (
+            <li key={p.href} className="flex flex-col gap-2 py-4">
+              <div className="flex flex-col gap-1 md:flex-row md:items-baseline md:justify-between md:gap-8">
+                <a
+                  href={p.href}
+                  className="text-lg text-neutral-100 underline underline-offset-4 transition-opacity hover:opacity-70"
+                >
+                  {p.title}: {p.subtitle}
+                </a>
+                <span className="shrink-0 text-sm text-neutral-400">
+                  {p.venue}
+                </span>
+              </div>
+              <span className="text-sm text-neutral-400">{p.authors}</span>
+              <p className="max-w-3xl text-neutral-200">{p.summary}</p>
+              <div className="flex flex-wrap gap-5 text-sm text-neutral-300">
+                {p.links.map((l) => (
+                  <a
+                    key={l.href}
+                    href={l.href}
+                    className="underline underline-offset-4 transition-opacity hover:opacity-70"
+                  >
+                    {l.label}
+                  </a>
+                ))}
+              </div>
             </li>
           ))}
         </ul>
