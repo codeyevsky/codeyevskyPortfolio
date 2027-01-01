@@ -193,7 +193,7 @@ export default async function Home() {
             grantee.
           </p>
           <p className="text-lg leading-relaxed text-neutral-200">
-            I do work on AI Safety as a researcher and AI Agent Security as a
+            I do work on AI Safety as a researcher and AI Agent Security as an
             engineer. I do have{" "}
             <a
               href="https://github.com/solongate"
